@@ -3,8 +3,8 @@ package tui
 import (
 	"strings"
 
+	appcommands "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/commands"
 	tea "github.com/charmbracelet/bubbletea"
-	appcommands "github.com/usewhale/whale/internal/runtime/commands"
 )
 
 type slashSuggestion struct {

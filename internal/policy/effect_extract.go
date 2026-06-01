@@ -3,8 +3,8 @@ package policy
 import (
 	"strings"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/policy/effects"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy/effects"
 )
 
 func (p RulePolicy) effectPlanFor(spec core.ToolSpec, call core.ToolCall) effects.Plan {

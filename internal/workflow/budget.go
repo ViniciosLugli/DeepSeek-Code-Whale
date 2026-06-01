@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"sync/atomic"
 
-	"github.com/usewhale/whale/internal/llm"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
 )
 
 type workflowBudget struct {

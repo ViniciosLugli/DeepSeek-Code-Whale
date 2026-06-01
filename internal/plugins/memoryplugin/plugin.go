@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 type Plugin struct{}

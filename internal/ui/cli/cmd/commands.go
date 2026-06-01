@@ -13,8 +13,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/usewhale/whale/internal/app"
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 func newExecCmd(opts *cliOptions) *cobra.Command {
@@ -133,7 +133,7 @@ func newDoctorCmd(opts *cliOptions) *cobra.Command {
 func newSetupCmd(opts *cliOptions) *cobra.Command {
 	return &cobra.Command{
 		Use:   "setup",
-		Short: "Save your DeepSeek API key for future Whale sessions",
+		Short: "Save your API key for future Whale sessions",
 		Args:  cobra.NoArgs,
 		RunE: func(cmd *cobra.Command, args []string) error {
 			if err := rejectWorktreeFlag(cmd); err != nil {
@@ -147,12 +147,17 @@ func newSetupCmd(opts *cliOptions) *cobra.Command {
 func runSetup(out io.Writer, in io.Reader, dataDir string) error {
 	reader := bufio.NewReader(in)
 	envKey := strings.TrimSpace(os.Getenv("DEEPSEEK_API_KEY"))
+	envKeyName := "DEEPSEEK_API_KEY"
+	if envKey == "" {
+		envKey = strings.TrimSpace(os.Getenv("PIONEER_API_KEY"))
+		envKeyName = "PIONEER_API_KEY"
+	}
 	fmt.Fprintln(out, "Whale setup")
 	if envKey != "" {
-		fmt.Fprintln(out, "DEEPSEEK_API_KEY is set in the current environment.")
-		fmt.Fprint(out, "DeepSeek API key (press enter to reuse current env value): ")
+		fmt.Fprintf(out, "%s is set in the current environment.\n", envKeyName)
+		fmt.Fprint(out, "API key (press enter to reuse current env value): ")
 	} else {
-		fmt.Fprint(out, "DeepSeek API key: ")
+		fmt.Fprint(out, "API key: ")
 	}
 	line, err := reader.ReadString('\n')
 	if err != nil && err != io.EOF {
@@ -168,7 +173,7 @@ func runSetup(out io.Writer, in io.Reader, dataDir string) error {
 	if err := app.SaveCredentials(dataDir, app.Credentials{DeepSeekAPIKey: key}); err != nil {
 		return err
 	}
-	fmt.Fprintf(out, "saved DeepSeek API key to %s\n", filepath.Join(dataDir, "credentials.json"))
+	fmt.Fprintf(out, "saved API key to %s\n", filepath.Join(dataDir, "credentials.json"))
 	fmt.Fprintln(out, "Run `whale` to start a session.")
 	return nil
 }

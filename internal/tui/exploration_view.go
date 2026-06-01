@@ -3,7 +3,7 @@ package tui
 import (
 	"strings"
 
-	tuirender "github.com/usewhale/whale/internal/tui/render"
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
 )
 
 func projectExplorationMessages(messages []tuirender.UIMessage) []tuirender.UIMessage {

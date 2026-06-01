@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/usewhale/whale/internal/shell"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/shell"
 )
 
 func TestWindowsHookRunnerRealShellPreToolBlock(t *testing.T) {

@@ -5,7 +5,7 @@ BIN ?= bin/whale
 endif
 GOCACHE_DIR ?= $(CURDIR)/.gocache
 VERSION ?= dev
-LDFLAGS := -X github.com/usewhale/whale/internal/build.Version=$(VERSION)
+LDFLAGS := -X github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/build.Version=$(VERSION)
 
 .PHONY: help build fmt-check vet test test-tui test-evals test-windows run clean
 

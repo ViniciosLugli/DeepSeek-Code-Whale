@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/usewhale/whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
 )
 
 func TestRunStream_BlocksWhenBudgetExceeded(t *testing.T) {

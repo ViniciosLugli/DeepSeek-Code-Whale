@@ -1,9 +1,9 @@
 package tui
 
 import (
+	appcommands "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/commands"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 	tea "github.com/charmbracelet/bubbletea"
-	appcommands "github.com/usewhale/whale/internal/runtime/commands"
-	"github.com/usewhale/whale/internal/runtime/protocol"
 	"strings"
 	"testing"
 )

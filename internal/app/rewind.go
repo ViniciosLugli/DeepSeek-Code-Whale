@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/usewhale/whale/internal/checkpoint"
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/checkpoint"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 func isRewindCommand(line string) bool {

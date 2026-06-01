@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/usewhale/whale/internal/llm"
-	llmretry "github.com/usewhale/whale/internal/llm/retry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
+	llmretry "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/retry"
 )
 
 type mockProvider struct {

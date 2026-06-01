@@ -8,9 +8,9 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/usewhale/whale/internal/app"
-	"github.com/usewhale/whale/internal/app/service"
-	"github.com/usewhale/whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app/service"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 )
 
 const maxClientMessageBytes = 16 * 1024 * 1024

@@ -12,7 +12,7 @@ import (
 	gmrenderer "github.com/yuin/goldmark/renderer"
 	"github.com/yuin/goldmark/util"
 
-	tuitheme "github.com/usewhale/whale/internal/tui/theme"
+	tuitheme "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/theme"
 )
 
 func boolPtr(v bool) *bool       { return &v }

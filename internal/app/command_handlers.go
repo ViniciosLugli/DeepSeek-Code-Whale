@@ -6,9 +6,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/usewhale/whale/internal/plugins"
-	"github.com/usewhale/whale/internal/session"
-	"github.com/usewhale/whale/internal/workflow"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/workflow"
 )
 
 type CommandExecution struct {

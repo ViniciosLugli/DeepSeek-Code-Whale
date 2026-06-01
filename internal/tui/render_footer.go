@@ -1,8 +1,8 @@
 package tui
 
 import (
+	tuitheme "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/theme"
 	"github.com/charmbracelet/lipgloss"
-	tuitheme "github.com/usewhale/whale/internal/tui/theme"
 	"strings"
 )
 

@@ -8,7 +8,7 @@ import (
 	xansi "github.com/charmbracelet/x/ansi"
 	"github.com/muesli/termenv"
 
-	tuirender "github.com/usewhale/whale/internal/tui/render"
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
 )
 
 func TestRenderChatItemLinesPreservesStyledUserPromptPadding(t *testing.T) {

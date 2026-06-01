@@ -13,10 +13,10 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/llm"
-	llmretry "github.com/usewhale/whale/internal/llm/retry"
-	whaletools "github.com/usewhale/whale/internal/tools"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
+	llmretry "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/retry"
+	whaletools "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tools"
 )
 
 type fakeTool struct{ n string }
@@ -651,6 +651,69 @@ func TestWithBaseURLOverridesEnvironment(t *testing.T) {
 	}
 	if c.baseURL != "https://config.example" {
 		t.Fatalf("baseURL: want config override, got %q", c.baseURL)
+	}
+}
+
+func TestPioneerEnvironmentSelectsPioneerBaseURL(t *testing.T) {
+	t.Setenv("DEEPSEEK_API_KEY", "")
+	t.Setenv("DEEPSEEK_BASE_URL", "")
+	t.Setenv("PIONEER_API_KEY", "pio_sk_test00000000000000000")
+	c, err := New()
+	if err != nil {
+		t.Fatalf("new client: %v", err)
+	}
+	if c.baseURL != defaultPioneerBaseURL {
+		t.Fatalf("baseURL: want Pioneer default, got %q", c.baseURL)
+	}
+	if c.apiKey != "pio_sk_test00000000000000000" {
+		t.Fatalf("apiKey: want Pioneer env key, got %q", c.apiKey)
+	}
+}
+
+func TestPioneerAPIKeySelectsPioneerBaseURL(t *testing.T) {
+	t.Setenv("DEEPSEEK_API_KEY", "")
+	t.Setenv("DEEPSEEK_BASE_URL", "")
+	t.Setenv("PIONEER_API_KEY", "")
+	c, err := New(WithAPIKey("pio_sk_test00000000000000000"))
+	if err != nil {
+		t.Fatalf("new client: %v", err)
+	}
+	if c.baseURL != defaultPioneerBaseURL {
+		t.Fatalf("baseURL: want Pioneer default, got %q", c.baseURL)
+	}
+}
+
+func TestPioneerAPIKeyOmitsDeepSeekThinkingFields(t *testing.T) {
+	var sawRequest bool
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		sawRequest = true
+		var payload map[string]any
+		if err := json.NewDecoder(r.Body).Decode(&payload); err != nil {
+			t.Fatalf("decode request body: %v", err)
+		}
+		if _, ok := payload["thinking"]; ok {
+			t.Fatalf("Pioneer request should not include thinking: %#v", payload["thinking"])
+		}
+		if _, ok := payload["reasoning_effort"]; ok {
+			t.Fatalf("Pioneer request should not include reasoning_effort: %#v", payload["reasoning_effort"])
+		}
+		w.Header().Set("Content-Type", "text/event-stream")
+		_, _ = fmt.Fprint(w, "data: {\"choices\":[{\"delta\":{\"content\":\"ok\"},\"finish_reason\":\"stop\"}]}\n\n")
+		_, _ = fmt.Fprint(w, "data: [DONE]\n\n")
+	}))
+	defer srv.Close()
+
+	c, err := New(WithBaseURL(srv.URL), WithAPIKey("pio_sk_test00000000000000000"))
+	if err != nil {
+		t.Fatalf("new client: %v", err)
+	}
+	for ev := range c.StreamResponse(context.Background(), []core.Message{{Role: core.RoleUser, Text: "hi"}}, nil) {
+		if ev.Type == llm.EventError {
+			t.Fatalf("provider error: %v", ev.Err)
+		}
+	}
+	if !sawRequest {
+		t.Fatal("expected request")
 	}
 }
 

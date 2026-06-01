@@ -2,10 +2,10 @@ package service
 
 import (
 	"fmt"
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/app"
-	appcommands "github.com/usewhale/whale/internal/commands"
-	"github.com/usewhale/whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
+	appcommands "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/commands"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
 	"strings"
 )
 

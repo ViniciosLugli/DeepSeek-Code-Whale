@@ -5,7 +5,7 @@ import (
 	"os"
 	"sort"
 
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 func (b *Toolset) listDir(ctx context.Context, call core.ToolCall) (core.ToolResult, error) {

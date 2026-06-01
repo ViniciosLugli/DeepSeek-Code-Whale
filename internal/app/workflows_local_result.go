@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/usewhale/whale/internal/workflow"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/workflow"
 )
 
 const workflowsRecentLimit = 10

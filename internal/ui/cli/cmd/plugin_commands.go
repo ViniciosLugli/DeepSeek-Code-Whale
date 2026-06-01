@@ -9,8 +9,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/usewhale/whale/internal/app"
-	"github.com/usewhale/whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
 )
 
 func newPluginCmd(opts *cliOptions) *cobra.Command {

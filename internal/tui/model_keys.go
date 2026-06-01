@@ -1,7 +1,7 @@
 package tui
 
 import (
-	"github.com/usewhale/whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 	"time"
 
 	tea "github.com/charmbracelet/bubbletea"

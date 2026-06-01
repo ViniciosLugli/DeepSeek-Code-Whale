@@ -16,18 +16,18 @@ import (
 	"testing"
 	"time"
 
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	appcommands "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/commands"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	whalemcp "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/mcp"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins/memoryplugin"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tasks"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/telemetry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/workflow"
 	"github.com/google/uuid"
-	"github.com/usewhale/whale/internal/agent"
-	appcommands "github.com/usewhale/whale/internal/commands"
-	"github.com/usewhale/whale/internal/core"
-	whalemcp "github.com/usewhale/whale/internal/mcp"
-	"github.com/usewhale/whale/internal/plugins/memoryplugin"
-	"github.com/usewhale/whale/internal/policy"
-	"github.com/usewhale/whale/internal/session"
-	"github.com/usewhale/whale/internal/store"
-	"github.com/usewhale/whale/internal/tasks"
-	"github.com/usewhale/whale/internal/telemetry"
-	"github.com/usewhale/whale/internal/workflow"
 )
 
 func TestResolveInitialSessionID(t *testing.T) {
@@ -2796,9 +2796,9 @@ func TestReviewPromptQuotesShellTargets(t *testing.T) {
 		},
 		{
 			name:    "pr",
-			args:    "pr https://github.com/usewhale/whale/pull/1?x=$(touch-pwn)",
-			want:    "gh pr diff 'https://github.com/usewhale/whale/pull/1?x=$(touch-pwn)'",
-			notWant: "gh pr diff https://github.com/usewhale/whale/pull/1?x=$(touch-pwn)",
+			args:    "pr https://github.com/ViniciosLugli/DeepSeek-Code-Whale/pull/1?x=$(touch-pwn)",
+			want:    "gh pr diff 'https://github.com/ViniciosLugli/DeepSeek-Code-Whale/pull/1?x=$(touch-pwn)'",
+			notWant: "gh pr diff https://github.com/ViniciosLugli/DeepSeek-Code-Whale/pull/1?x=$(touch-pwn)",
 		},
 		{
 			name:    "commit",

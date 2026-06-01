@@ -12,15 +12,15 @@ import (
 	"strings"
 	"time"
 
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/build"
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/defaults"
-	"github.com/usewhale/whale/internal/llm/deepseek"
-	"github.com/usewhale/whale/internal/policy"
-	"github.com/usewhale/whale/internal/store"
-	"github.com/usewhale/whale/internal/telemetry"
-	"github.com/usewhale/whale/internal/tools"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/build"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/deepseek"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/telemetry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tools"
 )
 
 type cliArgs struct {

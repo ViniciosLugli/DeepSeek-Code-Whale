@@ -2,8 +2,8 @@ package llm
 
 import "context"
 
-import "github.com/usewhale/whale/internal/core"
-import llmretry "github.com/usewhale/whale/internal/llm/retry"
+import "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+import llmretry "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/retry"
 
 type EventType string
 

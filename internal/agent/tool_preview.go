@@ -3,7 +3,7 @@ package agent
 import (
 	"context"
 
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 func (a *Agent) previewTool(ctx context.Context, tools *core.ToolRegistry, call core.ToolCall) map[string]any {

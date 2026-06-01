@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	whalemcp "github.com/usewhale/whale/internal/mcp"
+	whalemcp "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/mcp"
 )
 
 func (s *Service) startMCPStartup() {

@@ -3,7 +3,7 @@ package tui
 import (
 	"os/exec"
 
-	"github.com/usewhale/whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 )
 
 type Runtime interface {

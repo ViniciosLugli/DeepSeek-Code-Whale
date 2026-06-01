@@ -1,9 +1,9 @@
 package render
 
 import (
+	tuitheme "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/theme"
 	"github.com/charmbracelet/lipgloss"
 	xansi "github.com/charmbracelet/x/ansi"
-	tuitheme "github.com/usewhale/whale/internal/tui/theme"
 	"strings"
 )
 

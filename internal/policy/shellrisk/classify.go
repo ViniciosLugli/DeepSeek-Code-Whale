@@ -1,6 +1,6 @@
 package shellrisk
 
-import "github.com/usewhale/whale/internal/shellsafe"
+import "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/shellsafe"
 
 const (
 	CodeSafeRead      = "safe_read"

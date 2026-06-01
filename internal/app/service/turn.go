@@ -7,11 +7,11 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/app"
-	"github.com/usewhale/whale/internal/core"
-	llmretry "github.com/usewhale/whale/internal/llm/retry"
-	"github.com/usewhale/whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	llmretry "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/retry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 )
 
 func (s *Service) runTurn(line string, hiddenInput bool) {

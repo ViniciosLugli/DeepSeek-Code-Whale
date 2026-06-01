@@ -5,6 +5,7 @@ import "strings"
 const (
 	DefaultModel                 = "deepseek-v4-flash"
 	ProModel                     = "deepseek-v4-pro"
+	PioneerProModel              = "deepseek-ai/DeepSeek-V4-Pro"
 	DefaultReasoningEffort       = "high"
 	DefaultThinkingEnabled       = true
 	DefaultContextWindow         = 128_000
@@ -18,6 +19,7 @@ const (
 var supportedModels = []string{
 	DefaultModel,
 	ProModel,
+	PioneerProModel,
 }
 
 var defaultMemoryFileOrder = []string{
@@ -33,7 +35,7 @@ func SupportedModels() []string {
 func IsSupportedModel(model string) bool {
 	m := strings.ToLower(strings.TrimSpace(model))
 	for _, supported := range supportedModels {
-		if m == supported {
+		if m == strings.ToLower(supported) {
 			return true
 		}
 	}
@@ -46,7 +48,9 @@ func DefaultMemoryFileOrder() []string {
 
 func IsDeepSeekV4Model(model string) bool {
 	m := strings.ToLower(strings.TrimSpace(model))
-	return strings.Contains(m, DefaultModel) || strings.Contains(m, ProModel)
+	return strings.Contains(m, strings.ToLower(DefaultModel)) ||
+		strings.Contains(m, strings.ToLower(ProModel)) ||
+		strings.Contains(m, strings.ToLower(PioneerProModel))
 }
 
 // ContextWindowForModel returns the context window size in tokens for model.

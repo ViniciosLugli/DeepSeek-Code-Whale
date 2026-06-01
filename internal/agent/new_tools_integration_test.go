@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/session"
-	whaletools "github.com/usewhale/whale/internal/tools"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	whaletools "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tools"
 )
 
 type e2eNewToolsProvider struct {

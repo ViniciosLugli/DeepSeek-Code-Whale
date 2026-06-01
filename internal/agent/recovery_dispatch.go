@@ -5,9 +5,9 @@ import (
 	"encoding/json"
 	"time"
 
-	"github.com/usewhale/whale/internal/checkpoint"
-	"github.com/usewhale/whale/internal/core"
-	toolctx "github.com/usewhale/whale/internal/tools"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/checkpoint"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	toolctx "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tools"
 )
 
 func (a *Agent) dispatchWithRecovery(ctx context.Context, sessionID, assistantMessageID, checkpointMessageID, model string, call core.ToolCall, externalReadRoots []string, events chan<- AgentEvent, tools *core.ToolRegistry) (core.ToolResult, bool, bool) {

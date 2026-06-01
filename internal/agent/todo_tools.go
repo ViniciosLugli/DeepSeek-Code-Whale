@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
 )
 
 func (a *Agent) handleTodo(call core.ToolCall, sessionID string) (core.ToolResult, error) {

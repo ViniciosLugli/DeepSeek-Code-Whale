@@ -8,12 +8,14 @@ The fastest way to get started:
 whale setup
 ```
 
-This saves your DeepSeek API key to `~/.whale/credentials.json`.
+This saves your API key to `~/.whale/credentials.json`.
 
 You can also use the environment variable (takes precedence):
 
 ```bash
 DEEPSEEK_API_KEY=sk-... whale
+# or
+PIONEER_API_KEY=pio_sk_... whale
 ```
 
 Run `whale doctor` anytime to confirm your current setup.
@@ -26,14 +28,24 @@ Run `whale doctor` anytime to confirm your current setup.
 
 ```toml
 # .whale/config.toml (project) or ~/.whale/config.toml (global)
-[model]
-provider = "openai-compatible"
 model = "deepseek-chat"
-base_url = "https://api.deepseek.com/v1"
+
+[api]
+base_url = "https://api.deepseek.com"
 ```
 
 Whale is DeepSeek-native, but you can point it at any OpenAI-compatible endpoint.
 Other models may not support all features (tool calling, long context).
+
+Pioneer example:
+
+```toml
+model = "deepseek-ai/DeepSeek-V4-Pro"
+thinking_enabled = false
+
+[api]
+base_url = "https://api.pioneer.ai/v1"
+```
 
 ### Set up a proxy
 
@@ -58,13 +70,11 @@ The prompt is injected at the start of every new session.
 
 ```toml
 # .whale/config.toml — share with your team via git
-[model]
 model = "deepseek-chat"
 ```
 
 ```toml
 # .whale/config.local.toml — personal overrides, do not commit
-[model]
 model = "deepseek-reasoner"
 ```
 
@@ -99,12 +109,12 @@ Set `WHALE_HOME` to use a custom directory on any platform.
 ### All settings (`config.toml`)
 
 ```toml
-[model]
-provider = "deepseek"                  # or "openai-compatible"
 model = "deepseek-chat"                # or "deepseek-reasoner"
-base_url = "https://api.deepseek.com/v1"
-http_proxy = ""                        # proxy for API calls
-https_proxy = ""
+reasoning_effort = "high"              # high | max
+thinking_enabled = true
+
+[api]
+base_url = "https://api.deepseek.com"
 
 [settings]
 prompt = ""                            # custom system prompt prefix
@@ -141,6 +151,7 @@ level = "info"                         # debug | info | warn | error
 | Variable | Overrides |
 |---|---|
 | `DEEPSEEK_API_KEY` | Credential in `~/.whale/credentials.json` |
+| `PIONEER_API_KEY` | Credential in `~/.whale/credentials.json` when `DEEPSEEK_API_KEY` is unset |
 | `WHALE_HOME` | Global data directory (`~/.whale`) |
 | `HTTP_PROXY` / `HTTPS_PROXY` | Proxy settings in config |
 | `WHALE_MCP_CONFIG` | MCP config file path |

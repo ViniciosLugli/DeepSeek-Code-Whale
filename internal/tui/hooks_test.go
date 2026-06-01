@@ -7,7 +7,7 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	xansi "github.com/charmbracelet/x/ansi"
 
-	"github.com/usewhale/whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 )
 
 func TestHooksStartupReviewDispatchesReviewAndContinueActions(t *testing.T) {

@@ -17,8 +17,8 @@ import (
 
 	"github.com/BurntSushi/toml"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/shell"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/shell"
 )
 
 type HookEvent string

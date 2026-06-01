@@ -4,9 +4,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/usewhale/whale/internal/llm"
-	"github.com/usewhale/whale/internal/llm/deepseek"
-	llmretry "github.com/usewhale/whale/internal/llm/retry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/deepseek"
+	llmretry "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/retry"
 )
 
 type providerOptions struct {

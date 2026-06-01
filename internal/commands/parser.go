@@ -5,8 +5,8 @@ import (
 	"strings"
 	"time"
 
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
 	"github.com/google/uuid"
-	"github.com/usewhale/whale/internal/session"
 )
 
 type Result struct {

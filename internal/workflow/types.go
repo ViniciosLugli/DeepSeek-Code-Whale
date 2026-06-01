@@ -4,7 +4,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/usewhale/whale/internal/llm"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
 )
 
 type RunID string

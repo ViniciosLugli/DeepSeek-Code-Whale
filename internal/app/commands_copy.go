@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/usewhale/whale/internal/clipboard"
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/clipboard"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 const copyMaxLookback = 20

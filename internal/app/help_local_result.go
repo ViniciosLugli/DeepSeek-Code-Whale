@@ -3,7 +3,7 @@ package app
 import (
 	"strings"
 
-	appcommands "github.com/usewhale/whale/internal/commands"
+	appcommands "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/commands"
 )
 
 func buildHelpLocalResult() *LocalResult {

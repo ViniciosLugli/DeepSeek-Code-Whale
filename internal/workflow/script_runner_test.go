@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/usewhale/whale/internal/llm"
-	"github.com/usewhale/whale/internal/tasks"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tasks"
 )
 
 func TestScriptRunnerStartWorkflowLaunchesAsyncAndRecordsEvents(t *testing.T) {

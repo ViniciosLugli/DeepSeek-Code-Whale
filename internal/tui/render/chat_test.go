@@ -4,10 +4,10 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 	"github.com/charmbracelet/lipgloss"
 	xansi "github.com/charmbracelet/x/ansi"
 	"github.com/muesli/termenv"
-	"github.com/usewhale/whale/internal/runtime/protocol"
 )
 
 func assertVisibleWidthAtMost(t *testing.T, lines []string, maxWidth int) {
@@ -719,7 +719,7 @@ func TestChatLines_ContinuationIndent(t *testing.T) {
 
 func TestChatLines_AssistantMarkdownDoesNotUseBorderCard(t *testing.T) {
 	entries := []UIMessage{
-		{Role: "assistant", Kind: KindText, Text: "```markdown\n<p align=\"center\">\n  <a href=\"https://github.com/usewhale/whale/stargazers\">\n    <img src=\"https://img.shields.io/github/stars/usewhale/whale?style=for-the-badge&logo=github\" alt=\"stars\">\n  </a>\n</p>\n```"},
+		{Role: "assistant", Kind: KindText, Text: "```markdown\n<p align=\"center\">\n  <a href=\"https://github.com/ViniciosLugli/DeepSeek-Code-Whale/stargazers\">\n    <img src=\"https://img.shields.io/github/stars/usewhale/whale?style=for-the-badge&logo=github\" alt=\"stars\">\n  </a>\n</p>\n```"},
 	}
 	lines := ChatLines(entries, 80)
 	joined := joinedPlain(lines)

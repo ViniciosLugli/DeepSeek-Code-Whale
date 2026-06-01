@@ -5,9 +5,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/usewhale/whale/internal/llm"
-	"github.com/usewhale/whale/internal/session"
-	"github.com/usewhale/whale/internal/telemetry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/telemetry"
 )
 
 func (a *Agent) emitBudgetWarningIfNeeded(ctx context.Context, sessionID string, turnCost float64, events chan<- AgentEvent) bool {

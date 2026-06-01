@@ -13,13 +13,13 @@ import (
 	"github.com/spf13/cobra"
 	"github.com/spf13/pflag"
 
-	"github.com/usewhale/whale/internal/app"
-	"github.com/usewhale/whale/internal/app/appserver"
-	"github.com/usewhale/whale/internal/build"
-	"github.com/usewhale/whale/internal/defaults"
-	"github.com/usewhale/whale/internal/tui"
-	"github.com/usewhale/whale/internal/ui/tuiadapter"
-	whaleworktree "github.com/usewhale/whale/internal/worktree"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app/appserver"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/build"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/ui/tuiadapter"
+	whaleworktree "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/worktree"
 )
 
 type cliOptions struct {

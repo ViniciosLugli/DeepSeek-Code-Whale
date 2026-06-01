@@ -6,9 +6,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/llm"
-	"github.com/usewhale/whale/internal/llm/deepseek"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/deepseek"
 )
 
 const webFetchExtractorModel = "deepseek-v4-flash"

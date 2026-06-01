@@ -3,10 +3,10 @@ package render
 import (
 	"strings"
 
+	tuitheme "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/theme"
 	"github.com/alecthomas/chroma/v2"
 	"github.com/alecthomas/chroma/v2/lexers"
 	"github.com/charmbracelet/lipgloss"
-	tuitheme "github.com/usewhale/whale/internal/tui/theme"
 )
 
 const (

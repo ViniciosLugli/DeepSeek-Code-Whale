@@ -8,8 +8,11 @@ import (
 )
 
 func resolveDeepSeekAPIKey(dataDir string) (string, apiKeySource, error) {
-	if v := strings.TrimSpace(os.Getenv("DEEPSEEK_API_KEY")); v != "" {
-		return v, apiKeySourceEnv, nil
+	if v := strings.TrimSpace(os.Getenv(deepSeekAPIKeyEnv)); v != "" {
+		return v, apiKeySourceDeepSeekEnv, nil
+	}
+	if v := strings.TrimSpace(os.Getenv(pioneerAPIKeyEnv)); v != "" {
+		return v, apiKeySourcePioneerEnv, nil
 	}
 	creds, err := LoadCredentials(dataDir)
 	if err != nil {

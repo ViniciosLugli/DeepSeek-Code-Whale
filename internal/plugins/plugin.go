@@ -9,11 +9,11 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/core"
-	whalemcp "github.com/usewhale/whale/internal/mcp"
-	"github.com/usewhale/whale/internal/plugins/memoryplugin"
-	"github.com/usewhale/whale/internal/skills"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	whalemcp "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/mcp"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins/memoryplugin"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/skills"
 )
 
 type Capability string

@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/usewhale/whale/internal/checkpoint"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/checkpoint"
 )
 
 const (

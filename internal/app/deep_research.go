@@ -12,7 +12,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/usewhale/whale/internal/workflow"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/workflow"
 )
 
 const deepResearchUsage = "usage: /deep-research [--resume runId] question"

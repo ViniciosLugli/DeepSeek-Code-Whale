@@ -4,12 +4,12 @@ import (
 	"context"
 	"errors"
 	"fmt"
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/memory"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/memory"
 	"strings"
 )
 
-func doctorCheckAPIReach(ctx context.Context, key string) DoctorCheck {
+func doctorCheckAPIReach(ctx context.Context, key, baseURL string) DoctorCheck {
 	if strings.TrimSpace(key) == "" {
 		return DoctorCheck{
 			Label:  "api reach",
@@ -17,7 +17,7 @@ func doctorCheckAPIReach(ctx context.Context, key string) DoctorCheck {
 			Detail: "skipped — no API key configured",
 		}
 	}
-	msg, err := CheckDeepSeekAPIReachability(ctx, key)
+	msg, err := CheckDeepSeekAPIReachability(ctx, key, baseURL)
 	if err != nil {
 		level := DoctorFail
 		if errors.Is(err, errDoctorAuth) {

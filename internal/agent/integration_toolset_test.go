@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/usewhale/whale/internal/agent"
-	whaletools "github.com/usewhale/whale/internal/tools"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	whaletools "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tools"
 )
 
 type toolsetProvider struct {

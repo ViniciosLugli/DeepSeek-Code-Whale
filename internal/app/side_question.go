@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/usewhale/whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
 )
 
 func (a *App) RunSideQuestion(ctx context.Context, question string) (<-chan agent.SideQuestionEvent, error) {

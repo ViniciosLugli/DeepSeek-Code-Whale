@@ -3,7 +3,7 @@ package app
 import (
 	"context"
 	"fmt"
-	"github.com/usewhale/whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
 )
 
 func doctorCheckPlugins(ctx context.Context, cfg Config, workspaceRoot string) []DoctorCheck {

@@ -1,6 +1,6 @@
 package app
 
-import "github.com/usewhale/whale/internal/agent"
+import "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
 
 func renderHookReport(report agent.HookReport) []string {
 	out := make([]string, 0)

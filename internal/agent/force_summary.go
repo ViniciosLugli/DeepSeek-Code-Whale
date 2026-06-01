@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/llm"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
 )
 
 func (a *Agent) forceSummary(ctx context.Context, sessionID string, history []core.Message, reason string) (core.Message, error) {

@@ -1,6 +1,6 @@
 package memory
 
-import "github.com/usewhale/whale/internal/core"
+import "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 
 func HydrateRuntime(prefix *ImmutablePrefix, history []core.Message) *RuntimeState {
 	rt := NewRuntimeState(prefix)

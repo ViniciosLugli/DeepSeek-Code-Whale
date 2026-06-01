@@ -1,6 +1,6 @@
 package agent
 
-import "github.com/usewhale/whale/internal/core"
+import "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 
 const parallelSubagentToolName = "spawn_subagent"
 

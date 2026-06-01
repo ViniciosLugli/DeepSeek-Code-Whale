@@ -15,12 +15,12 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/usewhale/whale/internal/app"
-	"github.com/usewhale/whale/internal/policy"
-	"github.com/usewhale/whale/internal/runtime/protocol"
-	"github.com/usewhale/whale/internal/session"
-	"github.com/usewhale/whale/internal/store"
-	whaleworktree "github.com/usewhale/whale/internal/worktree"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
+	whaleworktree "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/worktree"
 )
 
 func TestRunSetupSavesCredentials(t *testing.T) {

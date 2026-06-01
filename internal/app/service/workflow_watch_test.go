@@ -3,7 +3,7 @@ package service
 import (
 	"testing"
 
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 func TestWorkflowRunIDFromToolResultUsesWorkflowMetadata(t *testing.T) {

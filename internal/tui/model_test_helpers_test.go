@@ -1,9 +1,9 @@
 package tui
 
 import (
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 	tea "github.com/charmbracelet/bubbletea"
 	xansi "github.com/charmbracelet/x/ansi"
-	"github.com/usewhale/whale/internal/runtime/protocol"
 	"os"
 	"os/exec"
 	"path/filepath"

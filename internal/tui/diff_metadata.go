@@ -7,8 +7,8 @@ import (
 
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/usewhale/whale/internal/core"
-	tuitheme "github.com/usewhale/whale/internal/tui/theme"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	tuitheme "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/theme"
 )
 
 var diffHunkHeaderRe = regexp.MustCompile(`^@@ -([0-9]+)(?:,[0-9]+)? \+([0-9]+)(?:,[0-9]+)? @@`)

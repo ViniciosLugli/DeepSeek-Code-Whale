@@ -3,8 +3,8 @@ package tui
 import (
 	"strings"
 
-	"github.com/usewhale/whale/internal/runtime/protocol"
-	tuirender "github.com/usewhale/whale/internal/tui/render"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
 )
 
 func (m *model) append(role, text string) {

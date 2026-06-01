@@ -15,11 +15,8 @@ import (
 
 var errDoctorAuth = errors.New("doctor auth error")
 
-func CheckDeepSeekAPIReachability(ctx context.Context, key string) (string, error) {
-	baseURL := strings.TrimRight(strings.TrimSpace(os.Getenv("DEEPSEEK_BASE_URL")), "/")
-	if baseURL == "" {
-		baseURL = "https://api.deepseek.com"
-	}
+func CheckDeepSeekAPIReachability(ctx context.Context, key, configuredBaseURL string) (string, error) {
+	baseURL := doctorAPIBaseURL(configuredBaseURL)
 	reqCtx, cancel := context.WithTimeout(ctx, 8*time.Second)
 	defer cancel()
 
@@ -38,7 +35,7 @@ func CheckDeepSeekAPIReachability(ctx context.Context, key string) (string, erro
 
 	switch {
 	case resp.StatusCode == http.StatusUnauthorized:
-		return "unauthorized — check your DeepSeek API key", fmt.Errorf("%w: 401", errDoctorAuth)
+		return "unauthorized — check your API key", fmt.Errorf("%w: 401", errDoctorAuth)
 	case resp.StatusCode == http.StatusForbidden:
 		return "forbidden — verify the key is active and allowed", fmt.Errorf("%w: 403", errDoctorAuth)
 	case resp.StatusCode >= 200 && resp.StatusCode < 500:
@@ -46,6 +43,19 @@ func CheckDeepSeekAPIReachability(ctx context.Context, key string) (string, erro
 	default:
 		return fmt.Sprintf("HTTP %d from %s", resp.StatusCode, baseURL), fmt.Errorf("http %d", resp.StatusCode)
 	}
+}
+
+func doctorAPIBaseURL(configuredBaseURL string) string {
+	if v := strings.TrimSpace(configuredBaseURL); v != "" {
+		return strings.TrimRight(v, "/")
+	}
+	if v := strings.TrimSpace(os.Getenv("DEEPSEEK_BASE_URL")); v != "" {
+		return strings.TrimRight(v, "/")
+	}
+	if strings.TrimSpace(os.Getenv("PIONEER_API_KEY")) != "" {
+		return "https://api.pioneer.ai/v1"
+	}
+	return "https://api.deepseek.com"
 }
 
 func classifyDoctorHTTPError(err error) string {

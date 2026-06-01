@@ -2,9 +2,9 @@ package tui
 
 import (
 	"fmt"
+	appcommands "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/commands"
+	tuitheme "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/theme"
 	"github.com/charmbracelet/lipgloss"
-	appcommands "github.com/usewhale/whale/internal/runtime/commands"
-	tuitheme "github.com/usewhale/whale/internal/tui/theme"
 	"math"
 	"strings"
 	"time"

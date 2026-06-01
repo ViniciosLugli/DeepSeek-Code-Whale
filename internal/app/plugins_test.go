@@ -6,10 +6,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/agent"
-	whalemcp "github.com/usewhale/whale/internal/mcp"
-	"github.com/usewhale/whale/internal/plugins"
-	"github.com/usewhale/whale/internal/plugins/memoryplugin"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	whalemcp "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/mcp"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins/memoryplugin"
 )
 
 func TestMemoryPluginToolsRegisteredByDefault(t *testing.T) {

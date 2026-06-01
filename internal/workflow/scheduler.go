@@ -9,8 +9,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/tasks"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tasks"
 )
 
 type AgentSpawner interface {

@@ -5,10 +5,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/policy"
-	"github.com/usewhale/whale/internal/session"
-	"github.com/usewhale/whale/internal/workflow"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/workflow"
 )
 
 func (a *App) RunUserPromptSubmitHook(input string) (blocked bool, output string, updatedInput string) {

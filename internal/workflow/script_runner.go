@@ -16,8 +16,8 @@ import (
 	"github.com/fastschema/qjs"
 	"github.com/google/uuid"
 
-	"github.com/usewhale/whale/internal/securefs"
-	"github.com/usewhale/whale/internal/tasks"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/securefs"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tasks"
 )
 
 const WorkflowStatusAsyncLaunched = "async_launched"

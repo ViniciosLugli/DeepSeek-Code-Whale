@@ -3,7 +3,7 @@ package app
 import (
 	"strings"
 
-	appcommands "github.com/usewhale/whale/internal/commands"
+	appcommands "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/commands"
 )
 
 type HelpCommand struct {
@@ -38,6 +38,6 @@ func BuildHelpText() string {
 		b.WriteString("  ")
 		b.WriteString(cmd.Description)
 	}
-	b.WriteString("\n\nFor more help: https://github.com/usewhale/whale")
+	b.WriteString("\n\nFor more help: https://github.com/ViniciosLugli/DeepSeek-Code-Whale")
 	return b.String()
 }

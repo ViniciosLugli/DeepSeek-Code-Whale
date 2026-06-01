@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 // seedSession creates a session with `nPrior` prior messages, each carrying

@@ -3,7 +3,7 @@ package service
 import (
 	"testing"
 
-	"github.com/usewhale/whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 )
 
 func TestServiceIntentKindMapsProtocolKinds(t *testing.T) {

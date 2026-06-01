@@ -3,7 +3,7 @@ package app
 import (
 	"fmt"
 
-	"github.com/usewhale/whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
 )
 
 func buildCompactLocalResult(info agent.CompactInfo, text string) *LocalResult {

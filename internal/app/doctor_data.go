@@ -2,8 +2,8 @@ package app
 
 import (
 	"fmt"
-	"github.com/usewhale/whale/internal/securefs"
-	"github.com/usewhale/whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/securefs"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
 	"os"
 	"path/filepath"
 	"strings"

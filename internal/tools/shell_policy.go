@@ -4,7 +4,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/usewhale/whale/internal/shellsafe"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/shellsafe"
 )
 
 var shellStallThreshold = 45 * time.Second

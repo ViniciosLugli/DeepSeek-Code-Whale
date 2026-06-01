@@ -1,7 +1,7 @@
 package app
 
 import (
-	"github.com/usewhale/whale/internal/skills"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/skills"
 	"sort"
 	"strings"
 )

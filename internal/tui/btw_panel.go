@@ -6,8 +6,8 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	tuirender "github.com/usewhale/whale/internal/tui/render"
-	tuitheme "github.com/usewhale/whale/internal/tui/theme"
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
+	tuitheme "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/theme"
 )
 
 type btwPanelState struct {

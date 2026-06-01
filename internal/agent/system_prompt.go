@@ -4,12 +4,12 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/usewhale/whale/internal/agent/planning"
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/memory"
-	"github.com/usewhale/whale/internal/session"
-	"github.com/usewhale/whale/internal/shell"
-	"github.com/usewhale/whale/internal/skills"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent/planning"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/memory"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/shell"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/skills"
 )
 
 func (a *Agent) buildTurnProviderHistory(sessionID string, rt *memory.RuntimeState) []core.Message {

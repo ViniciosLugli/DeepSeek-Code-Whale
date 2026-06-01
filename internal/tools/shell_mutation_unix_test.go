@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/usewhale/whale/internal/checkpoint"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/checkpoint"
 )
 
 func TestShellRunRecordsCheckpointForWorkspaceMutations(t *testing.T) {

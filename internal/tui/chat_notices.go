@@ -5,8 +5,8 @@ import (
 
 	"github.com/charmbracelet/lipgloss"
 
-	tuirender "github.com/usewhale/whale/internal/tui/render"
-	tuitheme "github.com/usewhale/whale/internal/tui/theme"
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
+	tuitheme "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/theme"
 )
 
 func (m model) approvalNoticeText(decision string) string {

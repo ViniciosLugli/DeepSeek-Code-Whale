@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	whalemcp "github.com/usewhale/whale/internal/mcp"
+	whalemcp "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/mcp"
 )
 
 func TestSummarizeMCPStatusShowsStartingProgress(t *testing.T) {

@@ -14,9 +14,9 @@ import (
 
 	"github.com/BurntSushi/toml"
 
-	"github.com/usewhale/whale/internal/agent"
-	whalemcp "github.com/usewhale/whale/internal/mcp"
-	"github.com/usewhale/whale/internal/skills"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	whalemcp "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/mcp"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/skills"
 )
 
 const (

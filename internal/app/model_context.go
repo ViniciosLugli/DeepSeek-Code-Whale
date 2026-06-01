@@ -1,6 +1,6 @@
 package app
 
-import "github.com/usewhale/whale/internal/defaults"
+import "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
 
 // contextWindowForModel returns the context window size (in tokens) for the given
 // model name. DeepSeek V4 models get 1M; everything else gets the default 128K.

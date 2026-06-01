@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 func TestStoreEvidenceAndProposalApply(t *testing.T) {

@@ -2,9 +2,9 @@ package tui
 
 import (
 	"fmt"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
 	tea "github.com/charmbracelet/bubbletea"
-	"github.com/usewhale/whale/internal/runtime/protocol"
-	tuirender "github.com/usewhale/whale/internal/tui/render"
 	"strings"
 	"testing"
 	"time"

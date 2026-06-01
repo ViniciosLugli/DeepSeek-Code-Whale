@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 func (a *Agent) refreshToolSnapshot(ctx context.Context) (*core.ToolRegistry, error) {

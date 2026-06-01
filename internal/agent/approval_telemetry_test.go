@@ -7,7 +7,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/usewhale/whale/internal/telemetry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/telemetry"
 )
 
 func TestApprovalTelemetryPersistsRequestAndDecision(t *testing.T) {

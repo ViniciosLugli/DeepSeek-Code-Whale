@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/session"
-	"github.com/usewhale/whale/internal/shell"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/shell"
 )
 
 func TestRuntimeEnvironmentBlockIncludesWorkspaceAndShellRunCWD(t *testing.T) {

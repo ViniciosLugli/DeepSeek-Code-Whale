@@ -3,10 +3,10 @@ package app
 import (
 	"errors"
 	"fmt"
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/defaults"
-	"github.com/usewhale/whale/internal/policy"
-	"github.com/usewhale/whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
 	"strings"
 )
 
@@ -82,12 +82,12 @@ func (a *App) SupportedEfforts() []string {
 }
 
 func (a *App) SetModelAndEffort(modelName, effort string) error {
-	m := strings.TrimSpace(strings.ToLower(modelName))
+	m := strings.TrimSpace(modelName)
 	e := normalizeEffort(effort)
 	if m == "" || e == "" {
 		return errors.New("model and effort are required")
 	}
-	if !containsString(a.SupportedModels(), m) {
+	if !defaults.IsSupportedModel(m) {
 		return fmt.Errorf("unsupported model: %s", modelName)
 	}
 	if !containsString(a.SupportedEfforts(), e) {

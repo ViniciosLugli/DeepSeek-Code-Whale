@@ -13,15 +13,16 @@ import (
 	"strings"
 	"time"
 
-	"github.com/usewhale/whale/internal/compact"
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/defaults"
-	"github.com/usewhale/whale/internal/llm"
-	llmretry "github.com/usewhale/whale/internal/llm/retry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/compact"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
+	llmretry "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/retry"
 )
 
 const (
 	defaultBaseURL               = "https://api.deepseek.com"
+	defaultPioneerBaseURL        = "https://api.pioneer.ai/v1"
 	defaultStreamMaxAttempts     = 6
 	defaultStreamIdleTimeout     = 90 * time.Second
 	maxToolResultReplayTokens    = 2000
@@ -34,6 +35,7 @@ var errIncompleteStream = errors.New("stream disconnected before completion")
 type Client struct {
 	apiKey            string
 	baseURL           string
+	baseURLExplicit   bool
 	httpClient        *http.Client
 	model             string
 	reasoningEffort   string
@@ -48,7 +50,12 @@ type Client struct {
 type Option func(*Client)
 
 func WithBaseURL(v string) Option {
-	return func(c *Client) { c.baseURL = strings.TrimRight(v, "/") }
+	return func(c *Client) {
+		if strings.TrimSpace(v) != "" {
+			c.baseURL = strings.TrimRight(strings.TrimSpace(v), "/")
+			c.baseURLExplicit = true
+		}
+	}
 }
 
 func WithHTTPClient(h *http.Client) Option {
@@ -105,7 +112,6 @@ func withRetrySleeper(s llmretry.Sleeper) Option {
 
 func New(opts ...Option) (*Client, error) {
 	c := &Client{
-		baseURL: strings.TrimRight(envOr("DEEPSEEK_BASE_URL", defaultBaseURL), "/"),
 		httpClient: &http.Client{
 			Timeout: 11 * time.Minute,
 		},
@@ -124,10 +130,13 @@ func New(opts ...Option) (*Client, error) {
 		c.apiKey = strings.TrimSpace(os.Getenv("DEEPSEEK_API_KEY"))
 	}
 	if strings.TrimSpace(c.apiKey) == "" {
-		return nil, errors.New("DeepSeek API key is not configured. Run `whale setup` to save one for Whale, or set `DEEPSEEK_API_KEY` in your environment")
+		c.apiKey = strings.TrimSpace(os.Getenv("PIONEER_API_KEY"))
 	}
-	if c.baseURL == "" {
-		c.baseURL = defaultBaseURL
+	if strings.TrimSpace(c.apiKey) == "" {
+		return nil, errors.New("DeepSeek API key is not configured. Run `whale setup` to save one for Whale, or set `DEEPSEEK_API_KEY`/`PIONEER_API_KEY` in your environment")
+	}
+	if !c.baseURLExplicit {
+		c.baseURL = defaultProviderBaseURL(c.apiKey)
 	}
 	c.retryPolicy = llmretry.NormalizePolicy(c.retryPolicy)
 	if c.retrySleeper == nil {
@@ -142,12 +151,17 @@ func New(opts ...Option) (*Client, error) {
 	return c, nil
 }
 
-func envOr(name, fallback string) string {
-	v := strings.TrimSpace(os.Getenv(name))
-	if v == "" {
-		return fallback
+func defaultProviderBaseURL(apiKey string) string {
+	if v := strings.TrimSpace(os.Getenv("DEEPSEEK_BASE_URL")); v != "" {
+		return strings.TrimRight(v, "/")
 	}
-	return v
+	if strings.TrimSpace(os.Getenv("DEEPSEEK_API_KEY")) != "" {
+		return defaultBaseURL
+	}
+	if strings.TrimSpace(os.Getenv("PIONEER_API_KEY")) != "" || strings.HasPrefix(strings.TrimSpace(apiKey), "pio_sk_") {
+		return defaultPioneerBaseURL
+	}
+	return defaultBaseURL
 }
 
 func (c *Client) StreamResponse(ctx context.Context, history []core.Message, tools []core.Tool) <-chan llm.ProviderEvent {
@@ -169,12 +183,14 @@ func (c *Client) stream(ctx context.Context, history []core.Message, tools []cor
 		"stream":         true,
 		"stream_options": map[string]any{"include_usage": true},
 		"messages":       msgs,
-		"thinking":       map[string]any{"type": "disabled"},
 	}
-	if c.thinkingEnabled {
-		payload["thinking"] = map[string]any{"type": "enabled"}
-		if strings.TrimSpace(c.reasoningEffort) != "" {
-			payload["reasoning_effort"] = c.reasoningEffort
+	if c.deepSeekExtensionsEnabled() {
+		payload["thinking"] = map[string]any{"type": "disabled"}
+		if c.thinkingEnabled {
+			payload["thinking"] = map[string]any{"type": "enabled"}
+			if strings.TrimSpace(c.reasoningEffort) != "" {
+				payload["reasoning_effort"] = c.reasoningEffort
+			}
 		}
 	}
 	if len(tools) > 0 {
@@ -255,6 +271,11 @@ func (c *Client) sendStreamRequest(ctx context.Context, body []byte) (*http.Resp
 		}
 	}
 	return resp, nil
+}
+
+func (c *Client) deepSeekExtensionsEnabled() bool {
+	return !strings.HasPrefix(strings.TrimSpace(c.apiKey), "pio_sk_") &&
+		!strings.Contains(strings.ToLower(strings.TrimSpace(c.baseURL)), "api.pioneer.ai")
 }
 
 type requestBuildError struct {

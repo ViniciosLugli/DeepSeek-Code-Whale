@@ -11,12 +11,12 @@ import (
 	"github.com/charmbracelet/bubbles/viewport"
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/usewhale/whale/internal/defaults"
-	"github.com/usewhale/whale/internal/notification"
-	appcommands "github.com/usewhale/whale/internal/runtime/commands"
-	"github.com/usewhale/whale/internal/runtime/protocol"
-	"github.com/usewhale/whale/internal/tui/composer"
-	tuirender "github.com/usewhale/whale/internal/tui/render"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/notification"
+	appcommands "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/commands"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/composer"
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
 )
 
 type mode int

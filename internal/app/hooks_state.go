@@ -7,10 +7,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/plugins"
-	"github.com/usewhale/whale/internal/securefs"
-	"github.com/usewhale/whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/securefs"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
 )
 
 type hookStateFile struct {

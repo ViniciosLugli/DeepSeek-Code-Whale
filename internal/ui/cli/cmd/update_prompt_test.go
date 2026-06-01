@@ -7,7 +7,7 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/usewhale/whale/internal/updatecheck"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/updatecheck"
 )
 
 func testUpdatePromptModel() updatePromptModel {

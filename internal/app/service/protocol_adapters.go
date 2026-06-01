@@ -1,13 +1,13 @@
 package service
 
 import (
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/app"
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/plugins"
-	"github.com/usewhale/whale/internal/policy"
-	"github.com/usewhale/whale/internal/runtime/protocol"
-	"github.com/usewhale/whale/internal/skills"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/skills"
 )
 
 func protocolLocalResult(result *app.LocalResult) *protocol.LocalResult {

@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
 )
 
 func TestFormatHookOutcomeLineIncludesCoreFields(t *testing.T) {

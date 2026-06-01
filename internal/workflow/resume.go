@@ -8,7 +8,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/usewhale/whale/internal/llm"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
 )
 
 type workflowResumeState struct {

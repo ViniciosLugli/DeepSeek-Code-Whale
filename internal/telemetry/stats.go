@@ -3,8 +3,8 @@ package telemetry
 import (
 	"strings"
 
-	"github.com/usewhale/whale/internal/defaults"
-	"github.com/usewhale/whale/internal/llm"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
 )
 
 type Pricing struct {

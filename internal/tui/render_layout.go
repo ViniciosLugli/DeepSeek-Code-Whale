@@ -1,8 +1,8 @@
 package tui
 
 import (
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
 	"github.com/charmbracelet/lipgloss"
-	tuirender "github.com/usewhale/whale/internal/tui/render"
 	"strings"
 )
 

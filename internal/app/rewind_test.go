@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/checkpoint"
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/checkpoint"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
 )
 
 func TestExecuteRewindListsRecentUserMessages(t *testing.T) {

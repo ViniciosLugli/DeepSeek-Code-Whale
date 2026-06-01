@@ -3,7 +3,7 @@ package tui
 import (
 	"strings"
 
-	"github.com/usewhale/whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 )
 
 func (m *model) syncModelEffortFromInfo(text string) {

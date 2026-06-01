@@ -3,10 +3,10 @@ package agent
 import (
 	"context"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/policy"
-	"github.com/usewhale/whale/internal/store"
-	"github.com/usewhale/whale/internal/telemetry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/telemetry"
 )
 
 func (a *Agent) ensureApprovalCacheLoaded(ctx context.Context, sessionID string) {

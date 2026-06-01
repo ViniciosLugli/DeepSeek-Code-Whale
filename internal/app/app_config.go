@@ -3,10 +3,10 @@ package app
 import (
 	"time"
 
-	"github.com/usewhale/whale/internal/defaults"
-	llmretry "github.com/usewhale/whale/internal/llm/retry"
-	"github.com/usewhale/whale/internal/policy"
-	"github.com/usewhale/whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
+	llmretry "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/retry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
 )
 
 func DefaultConfig() Config {

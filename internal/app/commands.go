@@ -2,8 +2,8 @@ package app
 
 import (
 	"fmt"
-	appcommands "github.com/usewhale/whale/internal/commands"
-	"github.com/usewhale/whale/internal/session"
+	appcommands "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/commands"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
 	"strings"
 	"time"
 )

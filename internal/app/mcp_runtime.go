@@ -3,8 +3,8 @@ package app
 import (
 	"context"
 
-	"github.com/usewhale/whale/internal/core"
-	whalemcp "github.com/usewhale/whale/internal/mcp"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	whalemcp "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/mcp"
 )
 
 func (a *App) InitializeMCP(ctx context.Context, emit func(whalemcp.StartupEvent)) {

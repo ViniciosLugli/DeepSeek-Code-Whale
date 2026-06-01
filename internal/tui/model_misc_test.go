@@ -7,8 +7,8 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/usewhale/whale/internal/runtime/protocol"
-	tuirender "github.com/usewhale/whale/internal/tui/render"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
 )
 
 func agentTurnMetadata() map[string]any {
@@ -117,7 +117,7 @@ func buildHelpTextForTest() string {
 		b.WriteString("  ")
 		b.WriteString(cmd.Description)
 	}
-	b.WriteString("\n\nFor more help: https://github.com/usewhale/whale")
+	b.WriteString("\n\nFor more help: https://github.com/ViniciosLugli/DeepSeek-Code-Whale")
 	return b.String()
 }
 func TestFinalAssistantDroppedTailPreservesToolOrder(t *testing.T) {

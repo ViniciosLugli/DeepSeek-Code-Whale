@@ -5,10 +5,10 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/usewhale/whale/internal/compact"
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/memory"
-	"github.com/usewhale/whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/compact"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/memory"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
 )
 
 type RunOptions struct {

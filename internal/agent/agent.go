@@ -8,17 +8,17 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/usewhale/whale/internal/checkpoint"
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/defaults"
-	"github.com/usewhale/whale/internal/llm"
-	llmretry "github.com/usewhale/whale/internal/llm/retry"
-	"github.com/usewhale/whale/internal/memory"
-	"github.com/usewhale/whale/internal/policy"
-	"github.com/usewhale/whale/internal/session"
-	"github.com/usewhale/whale/internal/skills"
-	"github.com/usewhale/whale/internal/store"
-	"github.com/usewhale/whale/internal/telemetry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/checkpoint"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
+	llmretry "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/retry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/memory"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/skills"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/telemetry"
 )
 
 var ErrSessionBusy = errors.New("session is currently processing another request")

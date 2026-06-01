@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/usewhale/whale/internal/ui/cli/cmd"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/ui/cli/cmd"
 )
 
 func main() {

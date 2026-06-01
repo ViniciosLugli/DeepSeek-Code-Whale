@@ -2,12 +2,12 @@ package tui
 
 import (
 	"fmt"
-	"github.com/usewhale/whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/core"
-	tuirender "github.com/usewhale/whale/internal/tui/render"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
 )
 
 func protocolMessagesForTest(messages []core.Message) []protocol.Message {

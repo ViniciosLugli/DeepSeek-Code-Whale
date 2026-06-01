@@ -4,8 +4,8 @@ import (
 	"context"
 	"encoding/json"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/webfetch"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/webfetch"
 )
 
 func (b *Toolset) fetch(ctx context.Context, call core.ToolCall) (core.ToolResult, error) {

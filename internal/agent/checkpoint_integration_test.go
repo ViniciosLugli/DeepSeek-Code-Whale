@@ -7,9 +7,9 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/checkpoint"
-	whaletools "github.com/usewhale/whale/internal/tools"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/checkpoint"
+	whaletools "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tools"
 )
 
 type checkpointProvider struct {

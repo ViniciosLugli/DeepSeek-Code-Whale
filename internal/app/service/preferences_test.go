@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/usewhale/whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
 )
 
 func TestConfigServiceDispatchPersists(t *testing.T) {

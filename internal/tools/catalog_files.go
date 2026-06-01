@@ -1,6 +1,6 @@
 package tools
 
-import "github.com/usewhale/whale/internal/core"
+import "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 
 const applyPatchDescription = `Apply structured multi-file patch text.
 

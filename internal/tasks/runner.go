@@ -3,11 +3,11 @@ package tasks
 import (
 	"strings"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/defaults"
-	"github.com/usewhale/whale/internal/llm"
-	"github.com/usewhale/whale/internal/policy"
-	"github.com/usewhale/whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
 )
 
 const (

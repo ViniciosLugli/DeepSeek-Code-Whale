@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/skills"
-	"github.com/usewhale/whale/internal/webfetch"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/skills"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/webfetch"
 )
 
 type Toolset struct {

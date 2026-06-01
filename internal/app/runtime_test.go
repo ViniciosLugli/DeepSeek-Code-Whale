@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/session"
-	"github.com/usewhale/whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
 )
 
 func TestHandleLocalCommandCompactUsageError(t *testing.T) {

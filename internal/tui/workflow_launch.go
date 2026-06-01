@@ -6,9 +6,9 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	appcommands "github.com/usewhale/whale/internal/runtime/commands"
-	"github.com/usewhale/whale/internal/runtime/protocol"
-	tuitheme "github.com/usewhale/whale/internal/tui/theme"
+	appcommands "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/commands"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
+	tuitheme "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/theme"
 )
 
 func (m *model) openWorkflowLaunch(result *protocol.LocalResult) tea.Cmd {

@@ -4,8 +4,8 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/usewhale/whale/internal/core"
-	whaleTools "github.com/usewhale/whale/internal/tools"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	whaleTools "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tools"
 )
 
 func TestDefaultToolPolicyAllowsOrdinaryShellCommands(t *testing.T) {

@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 const ApprovalEventsSuffix = ".approval_events.jsonl"

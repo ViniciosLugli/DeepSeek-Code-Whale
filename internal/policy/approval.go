@@ -9,9 +9,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/policy/effects"
-	"github.com/usewhale/whale/internal/policy/shellrisk"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy/effects"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy/shellrisk"
 )
 
 type ApprovalRequest struct {

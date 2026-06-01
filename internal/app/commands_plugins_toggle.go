@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/usewhale/whale/internal/agent"
-	whalemcp "github.com/usewhale/whale/internal/mcp"
-	"github.com/usewhale/whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	whalemcp "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/mcp"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
 )
 
 func SetPluginEnabledConfig(cfg Config, workspaceRoot, id string, enabled bool) (Config, string, error) {

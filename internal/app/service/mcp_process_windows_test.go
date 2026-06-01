@@ -16,7 +16,7 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/usewhale/whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
 )
 
 const (

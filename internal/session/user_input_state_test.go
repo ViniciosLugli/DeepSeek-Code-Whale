@@ -3,7 +3,7 @@ package session
 import (
 	"testing"
 
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 func TestUserInputStateRoundTrip(t *testing.T) {

@@ -1,8 +1,8 @@
 package app
 
 import (
-	"github.com/usewhale/whale/internal/plugins"
-	"github.com/usewhale/whale/internal/tasks"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tasks"
 )
 
 func taskAgentDefinitions(in []plugins.AgentDefinition) []tasks.AgentDefinition {

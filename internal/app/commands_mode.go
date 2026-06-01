@@ -2,8 +2,8 @@ package app
 
 import (
 	"fmt"
-	"github.com/usewhale/whale/internal/compact"
-	"github.com/usewhale/whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/compact"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
 )
 
 func modeDisplay(mode session.Mode) string {

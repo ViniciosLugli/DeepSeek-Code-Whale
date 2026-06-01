@@ -10,7 +10,7 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/usewhale/whale/internal/checkpoint"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/checkpoint"
 )
 
 type fileMutationLocks struct {

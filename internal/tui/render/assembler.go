@@ -3,7 +3,7 @@ package render
 import (
 	"strings"
 
-	"github.com/usewhale/whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 )
 
 type MessageKind string

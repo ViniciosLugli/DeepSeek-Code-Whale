@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
 )
 
 type planModeHistoryProvider struct {

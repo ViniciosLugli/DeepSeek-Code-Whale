@@ -51,6 +51,12 @@ Linux:
 curl -fsSL https://raw.githubusercontent.com/usewhale/DeepSeek-Code-Whale/main/scripts/install.sh | sh
 ```
 
+Pioneer fork:
+
+```bash
+go install github.com/ViniciosLugli/DeepSeek-Code-Whale/cmd/whale@pioneer-support
+```
+
 Windows PowerShell:
 
 ```powershell

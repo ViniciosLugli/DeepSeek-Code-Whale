@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/usewhale/whale/internal/plugins"
-	"github.com/usewhale/whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
 )
 
 func intPtr(v int) *int    { return &v }

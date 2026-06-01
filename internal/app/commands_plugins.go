@@ -1,7 +1,7 @@
 package app
 
 import (
-	"github.com/usewhale/whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
 )
 
 func (a *App) PluginStatuses() []plugins.PluginStatus {

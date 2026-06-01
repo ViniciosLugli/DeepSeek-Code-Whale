@@ -2,7 +2,7 @@ package app
 
 import (
 	"fmt"
-	"github.com/usewhale/whale/internal/defaults"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
 )
 
 func formatUsageStats(stats usageStats) []string {

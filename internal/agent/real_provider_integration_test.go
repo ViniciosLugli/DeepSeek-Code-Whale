@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/usewhale/whale/internal/llm/deepseek"
-	"github.com/usewhale/whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/deepseek"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
 )
 
 func requireRealSmoke(t *testing.T) string {

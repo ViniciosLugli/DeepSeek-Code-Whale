@@ -2,8 +2,8 @@ package app
 
 import (
 	"context"
-	"github.com/usewhale/whale/internal/defaults"
-	"github.com/usewhale/whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
 	"os"
 	"runtime"
 	"strings"
@@ -33,7 +33,8 @@ type apiKeySource string
 
 const (
 	apiKeySourceMissing     apiKeySource = "missing"
-	apiKeySourceEnv         apiKeySource = "env"
+	apiKeySourceDeepSeekEnv apiKeySource = "deepseek-env"
+	apiKeySourcePioneerEnv  apiKeySource = "pioneer-env"
 	apiKeySourceCredentials apiKeySource = "credentials"
 )
 
@@ -80,7 +81,7 @@ func RunDoctor(ctx context.Context, cfg Config, workspaceRoot string, opts ...Do
 	}
 	var apiReachCheck DoctorCheck
 	if !skipNet {
-		apiReachCheck = doctorCheckAPIReach(ctx, key)
+		apiReachCheck = doctorCheckAPIReach(ctx, key, cfg.APIBaseURL)
 	}
 	memoryCheck := doctorCheckMemory(workspaceRoot, order, cfg.MemoryMaxChars)
 	hooksCheck := doctorCheckHooks(dataDir, workspaceRoot)

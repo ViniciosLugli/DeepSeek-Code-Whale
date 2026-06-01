@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/session"
-	"github.com/usewhale/whale/internal/store"
-	whaleworktree "github.com/usewhale/whale/internal/worktree"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
+	whaleworktree "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/worktree"
 )
 
 func TestBuildWorktreeExitSummaryCountsChangesAndCommits(t *testing.T) {

@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/usewhale/whale/internal/securefs"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/securefs"
 )
 
 func TestWindowsDoctorCheckDataDirACLReportsProtected(t *testing.T) {

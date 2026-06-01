@@ -7,10 +7,10 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/policy"
-	"github.com/usewhale/whale/internal/session"
-	"github.com/usewhale/whale/internal/telemetry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/telemetry"
 )
 
 type streamDispatchContext struct {

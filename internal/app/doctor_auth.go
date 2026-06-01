@@ -18,15 +18,21 @@ func doctorCheckAPIKey(dataDir string) (DoctorCheck, apiKeySource, string) {
 		return DoctorCheck{
 			Label:  "api key",
 			Level:  DoctorFail,
-			Detail: "not configured — run `whale setup` or set `DEEPSEEK_API_KEY`",
+			Detail: "not configured — run `whale setup` or set `DEEPSEEK_API_KEY`/`PIONEER_API_KEY`",
 		}, apiKeySourceMissing, ""
 	}
 	switch source {
-	case apiKeySourceEnv:
+	case apiKeySourceDeepSeekEnv:
 		return DoctorCheck{
 			Label:  "api key",
 			Level:  DoctorOK,
 			Detail: fmt.Sprintf("set via env DEEPSEEK_API_KEY (%s)", tailKey(key)),
+		}, source, key
+	case apiKeySourcePioneerEnv:
+		return DoctorCheck{
+			Label:  "api key",
+			Level:  DoctorOK,
+			Detail: fmt.Sprintf("set via env PIONEER_API_KEY (%s)", tailKey(key)),
 		}, source, key
 	case apiKeySourceCredentials:
 		return DoctorCheck{
@@ -38,7 +44,7 @@ func doctorCheckAPIKey(dataDir string) (DoctorCheck, apiKeySource, string) {
 		return DoctorCheck{
 			Label:  "api key",
 			Level:  DoctorFail,
-			Detail: "not configured — run `whale setup` or set `DEEPSEEK_API_KEY`",
+			Detail: "not configured — run `whale setup` or set `DEEPSEEK_API_KEY`/`PIONEER_API_KEY`",
 		}, apiKeySourceMissing, ""
 	}
 }

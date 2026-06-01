@@ -1,6 +1,6 @@
 package tools
 
-import "github.com/usewhale/whale/internal/core"
+import "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 
 func (b *Toolset) searchTools() []core.Tool {
 	return []core.Tool{

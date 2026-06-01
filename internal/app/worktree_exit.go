@@ -5,9 +5,9 @@ import (
 	"os"
 	"strings"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/session"
-	whaleworktree "github.com/usewhale/whale/internal/worktree"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	whaleworktree "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/worktree"
 )
 
 // worktreeChdirFn / worktreeGetwdFn are indirection points so tests can

@@ -2,7 +2,7 @@ package app
 
 import (
 	"fmt"
-	"github.com/usewhale/whale/internal/telemetry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/telemetry"
 	"sort"
 	"strings"
 	"time"

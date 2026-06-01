@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/memory"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/memory"
 )
 
 // buildTurnIterCost simulates what a single tool-loop iteration costs in

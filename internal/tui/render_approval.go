@@ -1,10 +1,10 @@
 package tui
 
 import (
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
+	tuitheme "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/theme"
 	"github.com/charmbracelet/lipgloss"
-	"github.com/usewhale/whale/internal/core"
-	tuirender "github.com/usewhale/whale/internal/tui/render"
-	tuitheme "github.com/usewhale/whale/internal/tui/theme"
 	"strings"
 )
 

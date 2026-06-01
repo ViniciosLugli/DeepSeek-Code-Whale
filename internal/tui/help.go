@@ -7,11 +7,11 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	appcommands "github.com/usewhale/whale/internal/runtime/commands"
-	tuitheme "github.com/usewhale/whale/internal/tui/theme"
+	appcommands "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/commands"
+	tuitheme "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/theme"
 )
 
-const helpDocsURL = "https://github.com/usewhale/whale"
+const helpDocsURL = "https://github.com/ViniciosLugli/DeepSeek-Code-Whale"
 
 func (m *model) openHelp() {
 	m.clearEphemeralMessages()

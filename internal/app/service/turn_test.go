@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
 )
 
 func TestTUIRunOptionsDefaultToCurrentViewMode(t *testing.T) {

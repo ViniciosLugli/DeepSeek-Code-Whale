@@ -75,8 +75,27 @@ func TestLoadDeepSeekAPIKeyPrefersEnvironment(t *testing.T) {
 	}
 }
 
+func TestLoadDeepSeekAPIKeyFallsBackToPioneerEnvironment(t *testing.T) {
+	dir := t.TempDir()
+	if err := SaveCredentials(dir, Credentials{DeepSeekAPIKey: "sk-file0000000000000000"}); err != nil {
+		t.Fatalf("SaveCredentials: %v", err)
+	}
+	t.Setenv("DEEPSEEK_API_KEY", "")
+	t.Setenv("PIONEER_API_KEY", "pio_sk_env00000000000000000")
+
+	got, err := LoadDeepSeekAPIKey(dir)
+	if err != nil {
+		t.Fatalf("LoadDeepSeekAPIKey: %v", err)
+	}
+	if got != "pio_sk_env00000000000000000" {
+		t.Fatalf("key: want pioneer env value, got %q", got)
+	}
+}
+
 func TestLoadDeepSeekAPIKeyFallsBackToCredentials(t *testing.T) {
 	dir := t.TempDir()
+	t.Setenv("DEEPSEEK_API_KEY", "")
+	t.Setenv("PIONEER_API_KEY", "")
 	want := "sk-file0000000000000000"
 	if err := SaveCredentials(dir, Credentials{DeepSeekAPIKey: want}); err != nil {
 		t.Fatalf("SaveCredentials: %v", err)
@@ -94,6 +113,9 @@ func TestLoadDeepSeekAPIKeyFallsBackToCredentials(t *testing.T) {
 func TestValidateDeepSeekAPIKey(t *testing.T) {
 	if err := ValidateDeepSeekAPIKey("sk-1234567890abcdef1234"); err != nil {
 		t.Fatalf("expected valid key: %v", err)
+	}
+	if err := ValidateDeepSeekAPIKey("pio_sk_1234567890abcdef1234"); err != nil {
+		t.Fatalf("expected valid Pioneer key: %v", err)
 	}
 	for _, tc := range []string{"", "abc", "sk-short"} {
 		if err := ValidateDeepSeekAPIKey(tc); err == nil {

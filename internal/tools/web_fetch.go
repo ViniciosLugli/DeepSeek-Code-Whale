@@ -3,7 +3,7 @@ package tools
 import (
 	"context"
 
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 func (b *Toolset) webFetch(ctx context.Context, call core.ToolCall) (core.ToolResult, error) {

@@ -3,7 +3,7 @@ package memory
 import (
 	"strings"
 
-	"github.com/usewhale/whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
 )
 
 type SessionRuntime struct {

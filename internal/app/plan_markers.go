@@ -3,7 +3,7 @@ package app
 import (
 	"context"
 
-	"github.com/usewhale/whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
 )
 
 const planNotApprovedMarkerText = "<plan_not_approved>\nThe user did not approve the proposed plan shown immediately before this marker. Treat that specific proposal as declined and do not implement it merely because it appears in history. Continue according to the active session mode and the user's later explicit requests.\n</plan_not_approved>"

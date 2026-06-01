@@ -5,9 +5,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
 )
 
 func (a *App) HookEntries() []agent.HookListEntry {

@@ -12,9 +12,9 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/usewhale/whale/internal/app"
-	"github.com/usewhale/whale/internal/build"
-	"github.com/usewhale/whale/internal/updatecheck"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/build"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/updatecheck"
 )
 
 type updatePromptOutcome int

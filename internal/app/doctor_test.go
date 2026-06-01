@@ -113,6 +113,21 @@ func TestRunDoctorUsesEnvKeyWhenPresent(t *testing.T) {
 	}
 }
 
+func TestRunDoctorUsesPioneerEnvKeyWhenPresent(t *testing.T) {
+	dataDir := t.TempDir()
+	workspace := t.TempDir()
+	t.Setenv("DEEPSEEK_API_KEY", "")
+	t.Setenv("PIONEER_API_KEY", "pio_sk_env1234567890abcdef")
+	report, err := RunDoctor(context.Background(), Config{DataDir: dataDir}, workspace, DoctorOptions{SkipNetworkChecks: true})
+	if err != nil {
+		t.Fatalf("RunDoctor: %v", err)
+	}
+	got := findDoctorCheck(report.Checks, "api key")
+	if got.Level != DoctorOK || !strings.Contains(got.Detail, "env PIONEER_API_KEY") {
+		t.Fatalf("api key check: %+v", got)
+	}
+}
+
 func TestRunDoctorReportsWhaleHomeOverride(t *testing.T) {
 	dataDir := t.TempDir()
 	workspace := t.TempDir()
@@ -154,15 +169,26 @@ func TestDoctorCheckDataDirACLOmittedOutsideWindows(t *testing.T) {
 
 func TestCheckDeepSeekAPIReachabilityClassifiesResponses(t *testing.T) {
 	t.Setenv("DEEPSEEK_BASE_URL", newDoctorServer(t, http.StatusUnauthorized).URL)
-	msg, err := CheckDeepSeekAPIReachability(context.Background(), "sk-1234567890abcdef1234")
+	msg, err := CheckDeepSeekAPIReachability(context.Background(), "sk-1234567890abcdef1234", "")
 	if err == nil || !strings.Contains(msg, "unauthorized") {
 		t.Fatalf("want unauthorized, got msg=%q err=%v", msg, err)
 	}
 
 	t.Setenv("DEEPSEEK_BASE_URL", newDoctorServer(t, http.StatusForbidden).URL)
-	msg, err = CheckDeepSeekAPIReachability(context.Background(), "sk-1234567890abcdef1234")
+	msg, err = CheckDeepSeekAPIReachability(context.Background(), "sk-1234567890abcdef1234", "")
 	if err == nil || !strings.Contains(msg, "forbidden") {
 		t.Fatalf("want forbidden, got msg=%q err=%v", msg, err)
+	}
+}
+
+func TestCheckDeepSeekAPIReachabilityUsesConfiguredBaseURL(t *testing.T) {
+	srv := newDoctorServer(t, http.StatusOK)
+	msg, err := CheckDeepSeekAPIReachability(context.Background(), "pio_sk_1234567890abcdef1234", srv.URL)
+	if err != nil {
+		t.Fatalf("CheckDeepSeekAPIReachability: %v", err)
+	}
+	if !strings.Contains(msg, srv.URL) {
+		t.Fatalf("message should include configured base URL, got %q", msg)
 	}
 }
 

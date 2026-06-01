@@ -4,10 +4,10 @@ import (
 	"context"
 	"os"
 
-	"github.com/usewhale/whale/internal/checkpoint"
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/plugins"
-	"github.com/usewhale/whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/checkpoint"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
 )
 
 func New(ctx context.Context, cfg Config, start StartOptions) (*App, error) {

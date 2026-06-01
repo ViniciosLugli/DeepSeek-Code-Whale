@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/usewhale/whale/internal/llm"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm"
 )
 
 func TestEstimateTurnUSD_FlashVsPro(t *testing.T) {

@@ -1,4 +1,4 @@
-module github.com/usewhale/whale
+module github.com/ViniciosLugli/DeepSeek-Code-Whale
 
 go 1.26.2
 

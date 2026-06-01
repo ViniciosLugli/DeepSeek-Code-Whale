@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/clipboard"
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/clipboard"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
 )
 
 func TestCopyMessageAge(t *testing.T) {

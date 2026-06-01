@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/usewhale/whale/internal/defaults"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/defaults"
 )
 
 type ProjectMemory struct {

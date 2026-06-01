@@ -8,10 +8,15 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/usewhale/whale/internal/securefs"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/securefs"
 )
 
-var deepSeekAPIKeyPattern = regexp.MustCompile(`^sk-[A-Za-z0-9_-]{16,}$`)
+const (
+	deepSeekAPIKeyEnv = "DEEPSEEK_API_KEY"
+	pioneerAPIKeyEnv  = "PIONEER_API_KEY"
+)
+
+var deepSeekAPIKeyPattern = regexp.MustCompile(`^(sk-[A-Za-z0-9_-]{16,}|pio_sk_[A-Za-z0-9_-]{16,})$`)
 
 type Credentials struct {
 	DeepSeekAPIKey string `json:"deepseek_api_key,omitempty"`
@@ -55,13 +60,16 @@ func ValidateDeepSeekAPIKey(key string) error {
 		return fmt.Errorf("empty key")
 	}
 	if !deepSeekAPIKeyPattern.MatchString(trimmed) {
-		return fmt.Errorf("invalid DeepSeek API key format")
+		return fmt.Errorf("invalid API key format")
 	}
 	return nil
 }
 
 func LoadDeepSeekAPIKey(dataDir string) (string, error) {
-	if v := strings.TrimSpace(os.Getenv("DEEPSEEK_API_KEY")); v != "" {
+	if v := strings.TrimSpace(os.Getenv(deepSeekAPIKeyEnv)); v != "" {
+		return v, nil
+	}
+	if v := strings.TrimSpace(os.Getenv(pioneerAPIKeyEnv)); v != "" {
 		return v, nil
 	}
 	creds, err := LoadCredentials(dataDir)

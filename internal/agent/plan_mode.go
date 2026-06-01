@@ -4,8 +4,8 @@ import (
 	"context"
 	"strings"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
 )
 
 // planState groups the plan-tracking vars that would otherwise be scattered

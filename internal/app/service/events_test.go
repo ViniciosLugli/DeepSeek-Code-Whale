@@ -13,17 +13,17 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/usewhale/whale/internal/agent"
-	"github.com/usewhale/whale/internal/app"
-	"github.com/usewhale/whale/internal/core"
-	llmretry "github.com/usewhale/whale/internal/llm/retry"
-	"github.com/usewhale/whale/internal/plugins"
-	"github.com/usewhale/whale/internal/policy"
-	"github.com/usewhale/whale/internal/runtime/protocol"
-	"github.com/usewhale/whale/internal/session"
-	"github.com/usewhale/whale/internal/skills"
-	"github.com/usewhale/whale/internal/store"
-	"github.com/usewhale/whale/internal/telemetry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/agent"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	llmretry "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/llm/retry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/plugins"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/policy"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/skills"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/store"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/telemetry"
 )
 
 func TestCriticalEventsDeliverAfterDeltaBackpressure(t *testing.T) {

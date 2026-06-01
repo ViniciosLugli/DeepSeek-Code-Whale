@@ -3,7 +3,7 @@ package app
 import (
 	"bufio"
 	"encoding/json"
-	"github.com/usewhale/whale/internal/telemetry"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/telemetry"
 	"os"
 	"path/filepath"
 	"strings"

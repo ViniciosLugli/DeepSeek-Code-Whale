@@ -5,7 +5,7 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea"
 
-	tuirender "github.com/usewhale/whale/internal/tui/render"
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
 )
 
 func (m *model) startupHeaderPrintCmd() tea.Cmd {

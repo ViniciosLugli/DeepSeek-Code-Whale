@@ -2,12 +2,12 @@ package tui
 
 import (
 	"fmt"
-	"github.com/usewhale/whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 	"strings"
 	"testing"
 	"time"
 
-	tuirender "github.com/usewhale/whale/internal/tui/render"
+	tuirender "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/tui/render"
 )
 
 // TestTurnDoneWhileFrozenFlushesFinalToScrollback guards the fix for the

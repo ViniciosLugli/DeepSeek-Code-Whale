@@ -1,6 +1,6 @@
 package memory
 
-import "github.com/usewhale/whale/internal/session"
+import "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/session"
 
 type ToolArgsState struct {
 	ToolName   string

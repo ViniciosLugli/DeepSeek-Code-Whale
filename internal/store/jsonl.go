@@ -14,8 +14,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/usewhale/whale/internal/core"
-	"github.com/usewhale/whale/internal/securefs"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/core"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/securefs"
 )
 
 type JSONLStore struct {

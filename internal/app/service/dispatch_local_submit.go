@@ -2,8 +2,8 @@ package service
 
 import (
 	"fmt"
-	"github.com/usewhale/whale/internal/app"
-	appcommands "github.com/usewhale/whale/internal/commands"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
+	appcommands "github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/commands"
 	"strings"
 )
 

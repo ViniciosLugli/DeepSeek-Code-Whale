@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usewhale/whale/internal/app"
-	"github.com/usewhale/whale/internal/runtime/protocol"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/app"
+	"github.com/ViniciosLugli/DeepSeek-Code-Whale/internal/runtime/protocol"
 )
 
 func TestRunEmitsReadyAndClosedOnEOF(t *testing.T) {
